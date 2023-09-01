@@ -1,40 +1,37 @@
 <!-- this is a comment: anything between a "not arrow" and "end arrow" don't show up but exist" -->
 <!-- Show how to build a heading and add the headers for the design -->
 <!-- the *** = add a horizontal line to split these up -->
-# This is an example of a design artifact for wireframes, class diagrams, and to be used for other artifacts.
+# This is an example of a design artifact for wireframes, class diagrams, and to be used for other artifacts. This version is completed for students based on work in class.
 
 ***
-
-<!-- Heading one contains the initial wireframe, you add heading using "#" at the start of the line or the "h1" to "h3" above -->
-<!-- # = heading number (so ### = h3) -->
 # Initial Wireframe sketch
-Below is a draft sketch of the UI (wireframe mockup):
-<!-- We'll link to our diagram in the diagrams folder within our repository -->
+Below is a draft sketch of the UI (wireframe mockup) storyboard for the pages between the Homepage and Academic Degree page (with Plan of Study page):
+
 ![Wireframe for mobile app conversion](https://github.com/RequirementsEngineeringTemplate/System-Analysis-Project/blob/main/diagrams/wireframe_example.jpg)
 
-<!-- ## = Heading 2 just like Word but made for websites to render -->
-<!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
-A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
-1. Enter them here based on your notes
-2. From Monday's class
+The essential overall function of the academic and plan of study pages is to allow students to see an overview of the courses within a degree path and describe both the degree paths themselves and the courses.
+1. Homepage - Launching Pad to other parts of website based on need. This should prioritize bringing in new students based on feedback from various stakeholder groups which showed that most current students, staff, and alumni use Google to find their needed page (and don't use the homepage much).
+2. Academic pages - moved out of landscape view because most phones aren't (and easier to adjust later). Primary purpose is to display a degree, its path, and describe both of those elements.
+3. Plan of Study - Displays a more detailed view of the required courses for the degree with credit hours by Semester.
 
-<!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
-Add a (quick, few sentences) paragraph explaining the problems converting some parts of the page to a mobile app. This is an important section for your resume because its showing you can both identify and solve an problems.
+**All pages**: Due to screen size limitations a major change for all pages was moving from a dropdown menu selector model to a side hamburger menu (one that expands from a small selection to a larger sub-selection based on a user's choice).
 
-If the conversion is shown in the wireframe, make sure to reference it (_in the wireframe you can see that we converted the hamburger menu to a hotdog_).
+**Academics**: Major change was moving the tab based selection to a dropdown though leaving "Overview" as the default selection. Other change was to change the _Plan of Study_ button to a selection within the aforementioned dropdown menu.
 
-<!-- finally we'll add the removed items -->
-<!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
-## Items removed from the homepage
-Here we list any items removed due to space restrictions and why they were ("not an essential function")
+**Plan of Study**: This was a major change all around, as it used to be a simple pdf but (as this would require a download and leaving the app to open) was converted to HTML using a very similar format.
 
-<!-- see list (1.) new line then 4 spaces and * give you a sublist -->
-1. 3 of the 5 "apply now" buttons
+## Pages with items added or removed
+
+1. Homepage
     * Due to the small screen size we only kept the essential so it doesn't seem like we're just shouting at people
-2. the other thing
-    * a reason here
+2. Academics
+    * To make it easier to maintain, the tab based menu was removed and replaced with a dropdown selector.
+3. Plan of Study
+    * The header was added and menu - consider removing header on this page to make it easier to read. 
+    * A button to go back was added to the bottom of the screen.
+    * Consider adding print button that calls the original pdf version for better printing
 
 No other items were removed from the initial mockup.
 
